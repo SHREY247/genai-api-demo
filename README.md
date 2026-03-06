@@ -35,13 +35,30 @@ genai-api-demo/
 
 ## Getting Started
 
-### 1. Install Dependencies
+### 1. Create and Activate a Virtual Environment
+
+```bash
+python3 -m venv venv
+```
+
+Activate it:
+
+- **Linux / macOS:**
+  ```bash
+  source venv/bin/activate
+  ```
+- **Windows:**
+  ```bash
+  venv\Scripts\activate
+  ```
+
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Setup Environment
+### 3. Setup Environment
 
 Create a `.env` file in the project root:
 
@@ -51,7 +68,7 @@ GROQ_API_KEY=your_api_key_here
 
 > You can get your API key from [https://console.groq.com](https://console.groq.com)
 
-### 3. Run the Demo
+### 4. Run the Demo
 
 ```bash
 python src/main.py
